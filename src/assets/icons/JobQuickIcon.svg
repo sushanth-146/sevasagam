@@ -1,0 +1,26 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="10" x2="106" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F5EDE0"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="26" y1="32" x2="82" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D88932"/>
+      <stop offset="1" stop-color="#8F450B"/>
+    </linearGradient>
+    <linearGradient id="tie" x1="60" y1="43" x2="60" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE15C"/>
+      <stop offset="1" stop-color="#E9A908"/>
+    </linearGradient>
+  </defs>
+  <rect x="29" y="32" width="62" height="47" rx="8" fill="url(#bag)"/>
+  <path d="M29 45H91" stroke="#A45A15" stroke-width="3"/>
+  <rect x="42" y="24" width="36" height="15" rx="5" fill="#2B3B57"/>
+  <rect x="49" y="29" width="22" height="10" rx="2" fill="#F0F3F9"/>
+  <rect x="24" y="40" width="10" height="21" rx="4" fill="#C26B1B"/>
+  <rect x="86" y="40" width="10" height="21" rx="4" fill="#C26B1B"/>
+  <path d="M53 43L60 36L67 43L60 50L53 43Z" fill="#FFE97F"/>
+  <path d="M54 50H66L64 82H56L54 50Z" fill="url(#tie)"/>
+  <path d="M55.5 62L64.5 71" stroke="#FCEEB1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64.5 62L55.5 71" stroke="#F1C039" stroke-width="2" stroke-linecap="round"/>
+</svg>

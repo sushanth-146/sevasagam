@@ -1,0 +1,53 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="10" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF8EC"/>
+      <stop offset="0.48" stop-color="#FBEED8"/>
+      <stop offset="1" stop-color="#F2DEC0"/>
+    </linearGradient>
+    <linearGradient id="border" x1="21" y1="15" x2="95" y2="101" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FCE5B0"/>
+      <stop offset="1" stop-color="#D79A32"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="24" y1="58" x2="81" y2="91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D9700D"/>
+      <stop offset="0.55" stop-color="#BE4E00"/>
+      <stop offset="1" stop-color="#8B3400"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="24" y1="57" x2="82" y2="67" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD56E"/>
+      <stop offset="1" stop-color="#F29C1F"/>
+    </linearGradient>
+    <linearGradient id="flameOuter" x1="52" y1="24" x2="52" y2="69" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF8C8"/>
+      <stop offset="0.42" stop-color="#FFD54C"/>
+      <stop offset="1" stop-color="#EB7F00"/>
+    </linearGradient>
+    <linearGradient id="flameInner" x1="52" y1="37" x2="52" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF3"/>
+      <stop offset="1" stop-color="#FFE39D"/>
+    </linearGradient>
+    <linearGradient id="note" x1="75" y1="37" x2="96" y2="67" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFBB35"/>
+      <stop offset="1" stop-color="#DD6A00"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M20 32C20 26.477 24.477 22 30 22H90C95.523 22 100 26.477 100 32V88C100 93.523 95.523 98 90 98H30C24.477 98 20 93.523 20 88V32Z" fill="#FFFFFF" fill-opacity="0.28"/>
+  <ellipse cx="52" cy="88" rx="31" ry="7.5" fill="#D88A17" fill-opacity="0.18"/>
+
+  <path d="M24 72.5C24 62.835 31.835 55 41.5 55H57.5C70.479 55 81 65.521 81 78.5V79.2C81 83.508 77.508 87 73.2 87H31.8C27.492 87 24 83.508 24 79.2V72.5Z" fill="url(#plate)"/>
+  <path d="M21.5 61.5C21.5 58.462 23.962 56 27 56H78C81.038 56 83.5 58.462 83.5 61.5C83.5 64.538 81.038 67 78 67H27C23.962 67 21.5 64.538 21.5 61.5Z" fill="url(#rim)"/>
+  <path d="M34 75.5C38.8 77.6 44.2 78.65 50 78.65C55.8 78.65 61.2 77.6 66 75.5" stroke="#FFDFA1" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M30 68.5H75" stroke="#9B3E00" stroke-width="1.4" stroke-linecap="round" opacity="0.22"/>
+  <circle cx="38.5" cy="61.5" r="2.45" fill="#FFF0CD"/>
+  <circle cx="52.5" cy="61.5" r="2.45" fill="#FFF0CD"/>
+  <circle cx="66.5" cy="61.5" r="2.45" fill="#FFF0CD"/>
+
+  <path d="M52 24C64.77 38.404 65.067 55.028 52 70.35C38.933 55.028 39.23 38.404 52 24Z" fill="url(#flameOuter)"/>
+  <path d="M52 36.8C58.896 45.335 58.575 54.561 52 62.75C45.425 54.561 45.104 45.335 52 36.8Z" fill="url(#flameInner)"/>
+  <path d="M52.1 29.8C54.906 33.837 56.026 37.862 55.46 41.874" stroke="#FFFBE8" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+
+  <path d="M79 42V61.5C79 64.124 76.874 66.25 74.25 66.25C71.626 66.25 69.5 64.124 69.5 61.5C69.5 58.876 71.626 56.75 74.25 56.75C75.403 56.75 76.46 57.161 77.283 57.846V46.689L92.5 43.25V55.5C92.5 58.124 90.374 60.25 87.75 60.25C85.126 60.25 83 58.124 83 55.5C83 52.876 85.126 50.75 87.75 50.75C88.903 50.75 89.96 51.161 90.783 51.846V39.7L79 42Z" fill="url(#note)"/>
+  <path d="M79 42L90.8 39.7" stroke="#A94E00" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+</svg>

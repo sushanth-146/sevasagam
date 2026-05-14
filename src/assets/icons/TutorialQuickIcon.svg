@@ -1,0 +1,39 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="10" x2="103" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F5EDE0"/>
+    </linearGradient>
+    <linearGradient id="board" x1="25" y1="22" x2="58" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4CAA5F"/>
+      <stop offset="1" stop-color="#2E7D44"/>
+    </linearGradient>
+    <linearGradient id="book" x1="23" y1="57" x2="56" y2="83" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="1" stop-color="#F2DFC5"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="64" y1="48" x2="89" y2="71" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#41577F"/>
+      <stop offset="1" stop-color="#243652"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="48" height="36" rx="5" fill="#FDB52A"/>
+  <rect x="28" y="28" width="40" height="28" rx="3" fill="url(#board)"/>
+  <path d="M35 38L44 43" stroke="#F6F2D9" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M44 43L50 35" stroke="#F6F2D9" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M35 38L31 42" stroke="#F6F2D9" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M48 41L61 39" stroke="#D5F0D6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M49 46L61 44" stroke="#D5F0D6" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22 65C22 61.686 24.686 59 28 59H48C52.418 59 56 62.582 56 67V84L42 80L28 84C24.686 84 22 81.314 22 78V65Z" fill="url(#book)"/>
+  <path d="M56 67C56 62.582 59.582 59 64 59H84C87.314 59 90 61.686 90 65V78C90 81.314 87.314 84 84 84L70 80L56 84V67Z" fill="url(#book)"/>
+  <path d="M40 65C35.333 64.333 30.667 64.333 26 65" stroke="#D8B27D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 70C35.333 69.333 30.667 69.333 26 70" stroke="#D8B27D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M80 65C75.333 64.333 70.667 64.333 66 65" stroke="#D8B27D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M80 70C75.333 69.333 70.667 69.333 66 70" stroke="#D8B27D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M60 58L84 67L60 76L36 67L60 58Z" fill="url(#cap)"/>
+  <path d="M76 66V77" stroke="#243652" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="76" cy="78.5" r="2.3" fill="#FDB52A"/>
+  <path d="M82 71V82" stroke="#FDB52A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M82 82L79 86" stroke="#FDB52A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M82 82L85 86" stroke="#FDB52A" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

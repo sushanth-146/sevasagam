@@ -1,0 +1,165 @@
+import { StyleSheet } from 'react-native';
+import { colors } from '../../theme/colors';
+import { fonts } from '../../theme/fonts';
+
+export const styles = StyleSheet.create({
+  wrapper: {
+    flex: 1,
+    paddingTop: 0,
+  },
+  contentContainer: {
+    paddingBottom: 100,
+  },
+  card: {
+    flexDirection: 'row',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 14,
+    padding: 8,
+    marginBottom: 12,
+    borderWidth: 1.5,
+    borderColor: '#E0B97C',
+    elevation: 4,
+    alignItems: 'flex-start',
+  },
+  likeButton: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#FFF7E8',
+    borderWidth: 1,
+    borderColor: '#F3D3A1',
+    shadowColor: '#D98E24',
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.16,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  likeIcon: {
+    width: 24,
+    height: 24,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  imageFrame: {
+    width: 138,
+    height: 116,
+    borderRadius: 7,
+    overflow: 'hidden',
+    backgroundColor: '#F5E8D2',
+    flexShrink: 0,
+    position: 'relative',
+  },
+  imageFrameCompact: {
+    width: 116,
+    height: 102,
+  },
+  image: {
+    width: '100%',
+    height: '100%',
+  },
+  imageOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(0, 0, 0, 0.12)',
+  },
+  durationBadge: {
+    position: 'absolute',
+    right: 8,
+    bottom: 8,
+    borderRadius: 999,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    backgroundColor: 'rgba(0, 0, 0, 0.7)',
+  },
+  durationBadgeText: {
+    color: '#FFFFFF',
+    fontSize: 11,
+    fontFamily: fonts.medium,
+  },
+  content: {
+    flex: 1,
+    marginLeft: 10,
+    minWidth: 0,
+    minHeight: 116,
+    justifyContent: 'space-between',
+  },
+  contentCompact: {
+    marginLeft: 8,
+    minHeight: 102,
+  },
+  headerRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    gap: 8,
+  },
+  title: {
+    flex: 1,
+    fontSize: 16,
+    color: '#000000',
+    fontFamily: fonts.bold,
+    lineHeight: 20,
+  },
+  titleCompact: {
+    fontSize: 14,
+    lineHeight: 18,
+  },
+  singer: {
+    fontSize: 14,
+    color: '#73757A',
+    fontFamily: fonts.medium,
+    lineHeight: 18,
+    marginTop: 4,
+  },
+  metaCompact: {
+    fontSize: 12,
+    lineHeight: 16,
+  },
+  bottomRow: {
+    marginTop: 8,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'flex-start',
+  },
+  metaRow: {
+    flex: 1,
+    justifyContent: 'center',
+  },
+  metaPillLabel: {
+    fontSize: 11,
+    color: '#73757A',
+    fontFamily: fonts.medium,
+    marginBottom: 2,
+  },
+  metaPillValue: {
+    fontSize: 14,
+    color: '#FEB815',
+    fontFamily: fonts.medium,
+  },
+  emptyState: {
+    marginTop: 12,
+    backgroundColor: colors.background,
+    borderRadius: 16,
+    borderWidth: 1.5,
+    borderColor: '#E0B97C',
+    paddingVertical: 24,
+    paddingHorizontal: 16,
+    alignItems: 'center',
+  },
+  emptyStateTitle: {
+    fontSize: 16,
+    color: '#000000',
+    fontFamily: fonts.bold,
+    marginBottom: 4,
+  },
+  emptyStateText: {
+    fontSize: 13,
+    color: '#73757A',
+    fontFamily: fonts.medium,
+    textAlign: 'center',
+  },
+});

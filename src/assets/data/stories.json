@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "Guru Sandesha",
+    "speaker": "Yuvavahini",
+    "location": "Karkala",
+    "date": "09/01/2026",
+    "description": "Guru Sandesha focuses on discipline and devotion. Join the live session to understand the meaning of Ekadashi and practical values for daily life.",
+    "images": [
+      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b",
+      "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70",
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+    ],
+    "category": "Spiritual"
+  },
+  {
+    "id": "2",
+    "title": "Life Values Talk",
+    "speaker": "Yuvavahini",
+    "location": "Karkala",
+    "date": "10/01/2026",
+    "description": "An inspiring talk on how to apply spiritual values in daily life.",
+    "images": [
+      "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e",
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d"
+    ],
+    "category": "Education"
+  }
+]

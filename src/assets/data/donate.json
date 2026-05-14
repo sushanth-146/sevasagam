@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "name": "Rashmi Poojary",
+    "location": "Karkala",
+    "title": "Medical Support for Surgery",
+    "description": "Please help Rashmi for his urgent surgery. Your support can save a life.",
+    "category": "Medical",
+    "amount": 500000,
+    "image": "https://i.pravatar.cc/150?img=47"
+  },
+  {
+    "id": "2",
+    "name": "Prakash Poojary",
+    "location": "Karkala",
+    "title": "Education Support for Higher Study",
+    "description": "Please help Prakash for his higher education. Your support can help his education.",
+    "category": "Education",
+    "amount": 500000,
+    "image": "https://i.pravatar.cc/150?img=12"
+  }
+]
+
+

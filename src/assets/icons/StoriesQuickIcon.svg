@@ -1,0 +1,31 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="14" y1="10" x2="106" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F5EDE0"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="24" y1="39" x2="51" y2="83" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4E617D"/>
+      <stop offset="1" stop-color="#263755"/>
+    </linearGradient>
+    <linearGradient id="camera" x1="56" y1="41" x2="90" y2="77" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#556B8F"/>
+      <stop offset="1" stop-color="#2A3C5A"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-12 40 65)">
+    <rect x="24" y="36" width="30" height="52" rx="7" fill="url(#phone)"/>
+    <rect x="28" y="42" width="22" height="34" rx="4" fill="#FFF5CF"/>
+    <circle cx="39" cy="58" r="6" fill="#FFD739"/>
+    <circle cx="37" cy="56" r="1.7" fill="#4D3C14"/>
+    <path d="M44 63C42.5 65 40.667 66 38.5 66C36.333 66 34.5 65 33 63" stroke="#4D3C14" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="39" cy="82" r="2" fill="#C9D4E7"/>
+  </g>
+  <g transform="translate(8 2)">
+    <rect x="48" y="40" width="40" height="29" rx="6" fill="url(#camera)"/>
+    <path d="M56 40L61 34H71L74 40" fill="#3C4E70"/>
+    <circle cx="68" cy="54.5" r="10" fill="#FFF7EE"/>
+    <circle cx="68" cy="54.5" r="6" fill="#233451"/>
+    <circle cx="82" cy="46" r="2.2" fill="#D8E3F4"/>
+  </g>
+</svg>

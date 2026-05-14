@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "671687586447",
+    "project_id": "bramhashree-a4ea6",
+    "storage_bucket": "bramhashree-a4ea6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:671687586447:android:ef24b29a65d0456068f6fa",
+        "android_client_info": {
+          "package_name": "com.sevasagam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4l1YXe455wr_rzUWjdZSzU0tHqFcruYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
